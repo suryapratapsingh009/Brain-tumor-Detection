@@ -1,0 +1,69 @@
+# ================================
+# Brain Tumor Detection - Python / Colab / TensorFlow
+# ================================
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints (keep Brain.ipynb itself)
+.ipynb_checkpoints/
+
+# Local datasets - do not commit MRI images
+# Adjust these paths if your dataset folders are named differently
+Training/
+Testing/
+data/
+datasets/
+
+# Generated trained models and checkpoints
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+checkpoints/
+saved_model/
+
+# TensorFlow / Keras logs and TensorBoard output
+logs/
+**/logs/
+tensorboard/
+
+# Optional: uncomment these only if you save generated evaluation plots in the repo root
+# training_history.png
+# confusion_matrix.png
+# roc_curve.png
+
+# Python packaging / test / coverage artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
