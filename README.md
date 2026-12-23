@@ -38,7 +38,7 @@ The folder names in your dataset must match the labels used by the notebook.
 A suggested layout for the GitHub repository:
 
 ```text
-Brain_Tumor_Detection/
+Brain-tumor-Detection/
 ├── Brain.ipynb
 ├── README.md
 ├── .gitignore
@@ -92,7 +92,7 @@ If your dataset is stored elsewhere, update `train_dir` and `test_dir` in the da
 
 You can open the notebook directly in Colab using the badge below (update the GitHub URL if your repository name or branch changes):
 
-[![Open In Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tusharchauhan1302/Brain_Tumor_Detection/blob/main/Brain.ipynb)
+[![Open In Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/suryapratapsingh009/Brain-tumor-Detection/blob/main/Brain.ipynb)
 
 ## Run Locally (Optional)
 
@@ -173,7 +173,8 @@ Before relying on the reported metrics or predictions, review these points in th
 ## Author / Project
 
 **Project:** Brain Tumor Detection and Classification Using Deep Learning  
-**Repository:** [Tusharchauhan1302/Brain_Tumor_Detection](https://github.com/Tusharchauhan1302/Brain_Tumor_Detection)
+**Author / GitHub:** [suryapratapsingh009](https://github.com/suryapratapsingh009)  
+**Repository:** [suryapratapsingh009/Brain-tumor-Detection](https://github.com/suryapratapsingh009/Brain-tumor-Detection)
 
 ---
 
